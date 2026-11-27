@@ -1,4 +1,4 @@
-module github.com/kalmbach/bkp
+module planetario.sh/bkp
 
 go 1.26.1
 

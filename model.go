@@ -15,8 +15,8 @@ import (
 	"charm.land/lipgloss/v2"
 
 	"github.com/dustin/go-humanize"
-	"github.com/kalmbach/bkp/internal/crumbs"
-	"github.com/kalmbach/bkp/internal/mirror"
+	"planetario.sh/bkp/internal/crumbs"
+	"planetario.sh/bkp/internal/mirror"
 )
 
 // Catppuccin Mocha subset — https://catppuccin.com/palette
