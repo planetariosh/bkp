@@ -11,10 +11,10 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/kalmbach/bkp/internal/mirror"
+	"planetario.sh/bkp/internal/mirror"
 )
 
-const version = "0.1.2"
+const version = "0.2.0"
 
 func main() {
 	var showVersion bool
