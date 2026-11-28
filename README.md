@@ -8,7 +8,7 @@ files concurrently.
 ## Install
 
 ```
-go install github.com/kalmbach/bkp@latest
+go install planetario.sh/bkp@latest
 ```
 
 Requires Go 1.26 or newer.
